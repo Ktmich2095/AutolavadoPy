@@ -72,5 +72,4 @@ async def update_user(
             if roles is not None:
                 user.roles = roles
             return {"message": "Usuario actualizado", "user": user}
-
     return {"error": "Usuario no encontrado"}
